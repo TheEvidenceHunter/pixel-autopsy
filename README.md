@@ -2,15 +2,16 @@
 AI MEDIA FORENSICS • TAMPERING DETECTION
 ## Screenshots
 
+## Screenshots
+
 ### 1. Multi-Channel & Luminance Gradient Inspection
-![PIXEL AUTOPSY Channel Splitter](photo_2026-12-24_22-13-35.jpg)
+![PIXEL AUTOPSY Channel Splitter](photo_2026-12-24_22-13-15.jpg)
 
 ### 2. Grad-CAM AI Tampering Heatmap (`Blink` Mode)
 ![PIXEL AUTOPSY AI Heatmap](photo_2026-12-24_22-13-26.jpg)
 
 ### 3. Interactive Forensic X-Ray Loupe
 ![PIXEL AUTOPSY X-Ray Lens](photo_2026-12-24_22-13-35.jpg)
-
 
 ## Read this first
 This is a working screening tool, **not a validated or court-accredited system**.
