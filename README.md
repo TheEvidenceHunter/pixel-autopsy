@@ -9,7 +9,7 @@ AI MEDIA FORENSICS • TAMPERING DETECTION
 ![PIXEL AUTOPSY AI Heatmap](photo_2026-12-24_22-13-26.jpg)
 
 ### 3. Interactive Forensic X-Ray Loupe
-![PIXEL AUTOPSY X-Ray Lens](photo_2026-12-24_21-52-50.jpg)
+(photo_2026-12-24_21-52-39.jpg)
 
 
 ## Read this first
