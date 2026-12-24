@@ -1,9 +1,6 @@
 # PIXEL AUTOPSY
 AI MEDIA FORENSICS • TAMPERING DETECTION
 ## Screenshots
-
-## Screenshots
-
 ### 1. Multi-Channel & Luminance Gradient Inspection
 ![PIXEL AUTOPSY Channel Splitter](photo_2026-12-24_22-13-15.jpg)
 
