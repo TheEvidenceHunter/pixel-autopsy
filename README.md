@@ -1,4 +1,6 @@
 # PIXEL AUTOPSY
+[![DOI](https://zenodo.org)](https://doi.org)
+
 AI MEDIA FORENSICS • TAMPERING DETECTION
 ## Screenshots
 ### 1. Multi-Channel & Luminance Gradient Inspection
