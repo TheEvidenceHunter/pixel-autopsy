@@ -3,10 +3,11 @@ AI MEDIA FORENSICS • TAMPERING DETECTION
 ## Screenshots
 
 ### AI & Tampering Detection Workstation
-![PIXEL AUTOPSY Interface](screenshot-car-analysis.png)
+![PIXEL AUTOPSY Interface](photo_2026-12-24_21-52-39.jpg)
 
 ### Interactive Forensic Comparison & Heatmap
-![Forensic Comparison](screenshot-comparison.png)
+![Forensic Comparison](photo_2026-12-24_21-52-50.jpg)
+
 
 ## Read this first
 This is a working screening tool, **not a validated or court-accredited system**.
