@@ -1,0 +1,10 @@
+services:
+  pixel-autopsy:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"   # localhost only: there is no login
+    volumes:
+      - evidence:/data
+    restart: unless-stopped
+volumes:
+  evidence:

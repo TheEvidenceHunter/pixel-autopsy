@@ -1,0 +1,16 @@
+venv/ 
+.venv/ 
+__pycache__/ 
+*.py[cod] 
+evidence_vault/ 
+cases/ 
+uploads/ 
+temp/ 
+*.pdf 
+models/*.pth 
+models/*.pt 
+dist/ 
+build/ 
+*.spec
+evidence_store/ 
+models/

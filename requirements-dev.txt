@@ -1,0 +1,5 @@
+# tests only (scikit-image may need Python 3.14 or older)
+-r requirements.txt
+pytest>=8
+httpx>=0.27
+scikit-image>=0.22
